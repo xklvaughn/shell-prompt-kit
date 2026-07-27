@@ -1,0 +1,12 @@
+# Flat key/value configuration read by lib/prompt_core.sh.
+
+color_mode = "auto"        # auto | always | never
+separator = " "
+prompt_char = "$ "
+git_enabled = "true"
+git_branch_max = "24"
+git_show_dirty = "true"
+git_prefix = "("
+git_suffix = ")"
+status_prefix = "exit"
+status_show_zero = "false"
